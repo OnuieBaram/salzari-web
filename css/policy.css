@@ -1,0 +1,23 @@
+/* 개인정보처리방침·계정 삭제 안내 페이지 전용(앱 화면 css/app.css와 별개). CSP상 인라인 스타일 금지라 파일로 둔다. */
+:root { color-scheme: light dark; --fg: #1d2420; --sub: #4c5a52; --line: #d9e2dc; --accent: #1f7a4d; --bg: #ffffff; --box: #f3f7f4; --warn: #fff4d6; }
+@media (prefers-color-scheme: dark) {
+  :root { --fg: #e8eee9; --sub: #a9b8ae; --line: #33413a; --accent: #6fcf9a; --bg: #121714; --box: #1b231e; --warn: #3a3218; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.7 "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif; word-break: keep-all; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+header { border-bottom: 2px solid var(--accent); margin-bottom: 24px; padding-bottom: 12px; }
+header p { margin: 4px 0 0; color: var(--sub); font-size: 14px; }
+h1 { font-size: 26px; margin: 0; }
+h2 { font-size: 19px; margin: 32px 0 8px; color: var(--accent); }
+h3 { font-size: 16px; margin: 20px 0 6px; }
+p, li { margin: 6px 0; }
+ul, ol { padding-left: 22px; }
+table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 15px; }
+th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: var(--box); white-space: nowrap; }
+.box { background: var(--box); border-radius: 10px; padding: 14px 16px; margin: 12px 0; }
+.warn { background: var(--warn); border-radius: 10px; padding: 14px 16px; margin: 12px 0; }
+.fill { background: #ffe066; color: #000; padding: 0 4px; border-radius: 4px; font-weight: bold; }
+a { color: var(--accent); }
+footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line); color: var(--sub); font-size: 14px; }

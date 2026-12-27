@@ -1,0 +1,9 @@
+// Cloudflare Workers(정적 파일만) 배포 설정. Worker salzari-web 은 저장소 OnuieBaram/salzari-web 에 연결한다.
+//   루트 디렉터리 /, 빌드 명령 bash tools/make-config.sh, 배포 명령 npx wrangler deploy
+//   빌드 > 변수 및 암호: SALZARI_SUPABASE_URL, SALZARI_ANON_KEY (공개 키만), 선택 SALZARI_REDIRECT
+// name 은 Cloudflare 에 만든 Worker 이름과 같아야 한다.
+{
+  "name": "salzari-web",
+  "compatibility_date": "2026-12-19",
+  "assets": { "directory": "." }
+}
